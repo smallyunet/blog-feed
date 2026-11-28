@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-11-28T21:41:25.913Z",
+  "generatedAt": "2026-11-28T21:42:40.167Z",
   "sources": [
     {
       "id": "blog",
@@ -477,12 +477,12 @@
       "year": 2026
     },
     {
-      "id": "blog:https://smallyu.net/2026/08/03/PySonar2%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9AI%E8%8A%82%E7%9C%81Token/",
+      "id": "blog-b:https://b.smallyu.net/2026/08/03/PySonar2%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9AI%E8%8A%82%E7%9C%81Token/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "PySonar2 如何帮助 AI 节省 Token",
-      "url": "https://smallyu.net/2026/08/03/PySonar2%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9AI%E8%8A%82%E7%9C%81Token/",
+      "url": "https://b.smallyu.net/2026/08/03/PySonar2%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9AI%E8%8A%82%E7%9C%81Token/",
       "publishedAt": "2026-08-02T16:32:47.000Z",
       "updatedAt": "2026-08-09T04:36:03.375Z",
       "tags": [
@@ -1886,8 +1886,8 @@
       "publishedAt": "2025-08-18T13:50:50.000Z",
       "updatedAt": "2025-08-22T08:54:30.257Z",
       "tags": [
-        "Go",
-        "编程语言"
+        "编程语言",
+        "Go"
       ],
       "wordCount": 3285
     },
