@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-11-29T10:09:35.411Z",
+  "generatedAt": "2026-11-29T10:11:35.223Z",
   "sources": [
     {
       "id": "blog",
@@ -29,7 +29,7 @@
       "url": "https://t.smallyu.net/"
     }
   ],
-  "count": 684,
+  "count": 683,
   "items": [
     {
       "id": "micro:7247008372",
@@ -815,21 +815,6 @@
         "AI"
       ],
       "wordCount": 1061
-    },
-    {
-      "id": "blog:https://smallyu.net/2026/05/31/%E6%AF%94%E7%89%B9%E5%B8%81%E7%A4%BE%E5%8C%BA%E5%9C%A8%E8%AE%A8%E8%AE%BA%E7%9A%84%E6%8A%97%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E6%98%AF%E6%80%8E%E4%B9%88%E5%9B%9E%E4%BA%8B/",
-      "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
-      "title": "比特币社区在讨论的抗量子计算是怎么回事",
-      "url": "https://smallyu.net/2026/05/31/%E6%AF%94%E7%89%B9%E5%B8%81%E7%A4%BE%E5%8C%BA%E5%9C%A8%E8%AE%A8%E8%AE%BA%E7%9A%84%E6%8A%97%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E6%98%AF%E6%80%8E%E4%B9%88%E5%9B%9E%E4%BA%8B/",
-      "publishedAt": "2026-05-31T08:15:55.000Z",
-      "updatedAt": "2026-11-29T10:05:14.671Z",
-      "tags": [
-        "量子计算",
-        "比特币"
-      ],
-      "wordCount": 2992
     },
     {
       "id": "blog-b:https://b.smallyu.net/2026/05/27/%E6%9C%80%E8%BF%91%E5%A4%A7%E5%8D%8A%E5%B9%B4%E7%9A%84%E5%B7%A5%E4%BD%9C/",
