@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-11-29T10:06:57.216Z",
+  "generatedAt": "2026-11-29T10:08:14.758Z",
   "sources": [
     {
       "id": "blog",
@@ -668,14 +668,14 @@
       "wordCount": 2497
     },
     {
-      "id": "blog:https://smallyu.net/2026/07/05/%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AAPolymarket%E7%9A%84BTC-5%E5%88%86%E9%92%9F%E7%AD%96%E7%95%A5/",
+      "id": "blog-b:https://b.smallyu.net/2026/07/05/%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AAPolymarket%E7%9A%84BTC-5%E5%88%86%E9%92%9F%E7%AD%96%E7%95%A5/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "分享一个 Polymarket 的 BTC 5分钟策略",
-      "url": "https://smallyu.net/2026/07/05/%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AAPolymarket%E7%9A%84BTC-5%E5%88%86%E9%92%9F%E7%AD%96%E7%95%A5/",
+      "url": "https://b.smallyu.net/2026/07/05/%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AAPolymarket%E7%9A%84BTC-5%E5%88%86%E9%92%9F%E7%AD%96%E7%95%A5/",
       "publishedAt": "2026-07-04T17:32:20.000Z",
-      "updatedAt": "2026-08-09T04:50:13.356Z",
+      "updatedAt": "2026-11-29T10:05:14.671Z",
       "tags": [
         "策略"
       ],
@@ -824,7 +824,7 @@
       "title": "比特币社区在讨论的抗量子计算是怎么回事",
       "url": "https://smallyu.net/2026/05/31/%E6%AF%94%E7%89%B9%E5%B8%81%E7%A4%BE%E5%8C%BA%E5%9C%A8%E8%AE%A8%E8%AE%BA%E7%9A%84%E6%8A%97%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E6%98%AF%E6%80%8E%E4%B9%88%E5%9B%9E%E4%BA%8B/",
       "publishedAt": "2026-05-31T08:15:55.000Z",
-      "updatedAt": "2026-05-31T08:44:55.697Z",
+      "updatedAt": "2026-11-29T10:05:14.671Z",
       "tags": [
         "量子计算",
         "比特币"
@@ -1382,12 +1382,12 @@
       "wordCount": 2201
     },
     {
-      "id": "blog:https://smallyu.net/2025/12/02/%E6%88%91%E5%AF%B9%E4%BA%8EAI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%AD%94%E6%A1%88/",
+      "id": "blog-b:https://b.smallyu.net/2025/12/02/%E6%88%91%E5%AF%B9%E4%BA%8EAI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%AD%94%E6%A1%88/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "我对于 AI 时代的答案",
-      "url": "https://smallyu.net/2025/12/02/%E6%88%91%E5%AF%B9%E4%BA%8EAI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%AD%94%E6%A1%88/",
+      "url": "https://b.smallyu.net/2025/12/02/%E6%88%91%E5%AF%B9%E4%BA%8EAI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%AD%94%E6%A1%88/",
       "publishedAt": "2025-12-02T07:09:32.000Z",
       "updatedAt": "2025-12-22T01:59:40.047Z",
       "tags": [
@@ -1899,8 +1899,8 @@
       "publishedAt": "2025-08-18T13:50:50.000Z",
       "updatedAt": "2025-08-22T08:54:30.257Z",
       "tags": [
-        "编程语言",
-        "Go"
+        "Go",
+        "编程语言"
       ],
       "wordCount": 3285
     },
@@ -2277,8 +2277,8 @@
       "publishedAt": "2025-07-23T04:12:12.000Z",
       "updatedAt": "2026-05-27T07:28:42.310Z",
       "tags": [
-        "continuation",
-        "教程"
+        "教程",
+        "continuation"
       ],
       "wordCount": 2009
     },
@@ -2467,8 +2467,8 @@
       "publishedAt": "2025-06-24T13:51:06.000Z",
       "updatedAt": "2026-08-04T11:43:16.911Z",
       "tags": [
-        "教程",
-        "智能合约"
+        "智能合约",
+        "教程"
       ],
       "wordCount": 2005
     },
