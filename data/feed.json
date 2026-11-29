@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-11-29T10:08:14.758Z",
+  "generatedAt": "2026-11-29T10:09:35.411Z",
   "sources": [
     {
       "id": "blog",
@@ -1899,8 +1899,8 @@
       "publishedAt": "2025-08-18T13:50:50.000Z",
       "updatedAt": "2025-08-22T08:54:30.257Z",
       "tags": [
-        "Go",
-        "编程语言"
+        "编程语言",
+        "Go"
       ],
       "wordCount": 3285
     },
@@ -1940,11 +1940,11 @@
       "title": "Web3 项目分析计划",
       "url": "https://smallyu.net/2025/08/14/Web3%E9%A1%B9%E7%9B%AE%E5%88%86%E6%9E%90%E8%AE%A1%E5%88%92/",
       "publishedAt": "2025-08-14T15:00:00.000Z",
-      "updatedAt": "2025-09-30T17:05:54.826Z",
+      "updatedAt": "2026-11-29T10:04:59.643Z",
       "tags": [
         "项目分析"
       ],
-      "wordCount": 2622
+      "wordCount": 2600
     },
     {
       "id": "blog-crazy:https://crazy.smallyu.net/2025/08/14/%E7%BB%A7%E7%BB%ADWeb3%E9%A1%B9%E7%9B%AE%E5%88%86%E6%9E%90%E8%AE%A1%E5%88%92/",
@@ -2277,8 +2277,8 @@
       "publishedAt": "2025-07-23T04:12:12.000Z",
       "updatedAt": "2026-05-27T07:28:42.310Z",
       "tags": [
-        "教程",
-        "continuation"
+        "continuation",
+        "教程"
       ],
       "wordCount": 2009
     },
@@ -2467,8 +2467,8 @@
       "publishedAt": "2025-06-24T13:51:06.000Z",
       "updatedAt": "2026-08-04T11:43:16.911Z",
       "tags": [
-        "智能合约",
-        "教程"
+        "教程",
+        "智能合约"
       ],
       "wordCount": 2005
     },
