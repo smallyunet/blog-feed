@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-05T02:06:26.070Z",
+  "generatedAt": "2026-12-05T10:18:18.890Z",
   "sources": [
     {
       "id": "blog",
@@ -29,8 +29,22 @@
       "url": "https://t.smallyu.net/"
     }
   ],
-  "count": 683,
+  "count": 684,
   "items": [
+    {
+      "id": "blog-crazy:https://crazy.smallyu.net/2026/12/05/%E7%99%BD%E5%AE%AB%E7%9A%84%E5%AE%89%E6%A3%80%E6%9C%89%E5%A4%9A%E6%81%B6%E5%BF%83/",
+      "type": "article",
+      "source": "blog-crazy",
+      "sourceLabel": "疯狂版",
+      "title": "白宫的安检有多恶心",
+      "url": "https://crazy.smallyu.net/2026/12/05/%E7%99%BD%E5%AE%AB%E7%9A%84%E5%AE%89%E6%A3%80%E6%9C%89%E5%A4%9A%E6%81%B6%E5%BF%83/",
+      "publishedAt": "2026-12-05T10:15:16.000Z",
+      "updatedAt": "2026-12-05T10:15:29.844Z",
+      "tags": [
+        "生活"
+      ],
+      "wordCount": 586
+    },
     {
       "id": "micro:7247008372",
       "type": "micro",
