@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-08T10:35:29.298Z",
+  "generatedAt": "2026-12-08T15:01:16.930Z",
   "sources": [
     {
       "id": "blog",
@@ -29,8 +29,22 @@
       "url": "https://t.smallyu.net/"
     }
   ],
-  "count": 684,
+  "count": 685,
   "items": [
+    {
+      "id": "blog:https://smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/",
+      "type": "article",
+      "source": "blog",
+      "sourceLabel": "博客",
+      "title": "这次比特币回撤，才开始理解 “定投”",
+      "url": "https://smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/",
+      "publishedAt": "2026-12-08T14:45:07.000Z",
+      "updatedAt": "2026-12-08T14:52:45.741Z",
+      "tags": [
+        "投资"
+      ],
+      "wordCount": 906
+    },
     {
       "id": "blog-crazy:https://crazy.smallyu.net/2026/12/05/%E7%99%BD%E5%AE%AB%E7%9A%84%E5%AE%89%E6%A3%80%E6%9C%89%E5%A4%9A%E6%81%B6%E5%BF%83/",
       "type": "article",
