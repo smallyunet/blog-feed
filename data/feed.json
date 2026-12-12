@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-12T05:41:58.908Z",
+  "generatedAt": "2026-12-12T05:52:31.422Z",
   "sources": [
     {
       "id": "blog",
@@ -39,7 +39,7 @@
       "title": "这次比特币回撤，才开始理解 “定投”",
       "url": "https://b.smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/",
       "publishedAt": "2026-12-08T14:45:07.000Z",
-      "updatedAt": "2026-12-12T05:39:17.717Z",
+      "updatedAt": "2026-12-12T05:43:51.873Z",
       "tags": [
         "投资"
       ],
@@ -323,7 +323,7 @@
       "title": "Virae 项目的最新进展和困境",
       "url": "https://b.smallyu.net/2026/09/06/Virae%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95%E5%92%8C%E5%9B%B0%E5%A2%83/",
       "publishedAt": "2026-09-06T08:49:24.000Z",
-      "updatedAt": "2026-09-08T09:50:38.023Z",
+      "updatedAt": "2026-12-12T05:50:41.065Z",
       "tags": [
         "工作"
       ],
@@ -703,7 +703,7 @@
       "title": "分享一个 Polymarket 的 BTC 5分钟策略",
       "url": "https://b.smallyu.net/2026/07/05/%E5%88%86%E4%BA%AB%E4%B8%80%E4%B8%AAPolymarket%E7%9A%84BTC-5%E5%88%86%E9%92%9F%E7%AD%96%E7%95%A5/",
       "publishedAt": "2026-07-04T17:32:20.000Z",
-      "updatedAt": "2026-11-29T10:13:31.076Z",
+      "updatedAt": "2026-12-12T05:50:41.065Z",
       "tags": [
         "策略"
       ],
@@ -1768,7 +1768,7 @@
       "title": "我的加密货币定投策略（二）",
       "url": "https://b.smallyu.net/2025/08/28/%E6%88%91%E7%9A%84%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E5%AE%9A%E6%8A%95%E7%AD%96%E7%95%A5%EF%BC%88%E4%BA%8C%EF%BC%89/",
       "publishedAt": "2025-08-28T10:46:21.000Z",
-      "updatedAt": "2026-12-12T05:39:17.716Z",
+      "updatedAt": "2026-12-12T05:43:51.873Z",
       "tags": [
         "投资"
       ],
@@ -3277,7 +3277,7 @@
       "title": "我的加密货币定投策略（一）",
       "url": "https://b.smallyu.net/2024/08/28/%E6%88%91%E7%9A%84%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E5%AE%9A%E6%8A%95%E7%AD%96%E7%95%A5%EF%BC%88%E4%B8%80%EF%BC%89/",
       "publishedAt": "2024-08-27T18:15:14.000Z",
-      "updatedAt": "2026-12-12T05:39:17.716Z",
+      "updatedAt": "2026-12-12T05:43:51.873Z",
       "tags": [
         "投资"
       ],
@@ -5501,8 +5501,8 @@
       "publishedAt": "2022-04-21T13:31:39.000Z",
       "updatedAt": "2026-03-02T09:02:54.288Z",
       "tags": [
-        "观点",
-        "梦想"
+        "梦想",
+        "观点"
       ],
       "wordCount": 730
     },
