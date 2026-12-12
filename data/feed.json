@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-12T06:17:30.534Z",
+  "generatedAt": "2026-12-12T06:21:09.013Z",
   "sources": [
     {
       "id": "blog",
@@ -2441,14 +2441,14 @@
       "wordCount": 1220
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/",
+      "id": "blog:https://smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "Solana 智能合约开发教程 (3)",
-      "url": "https://b.smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/",
+      "url": "https://smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/",
       "publishedAt": "2025-06-27T16:01:01.000Z",
-      "updatedAt": "2025-12-03T09:25:53.988Z",
+      "updatedAt": "2026-12-12T06:19:34.314Z",
       "tags": [
         "教程",
         "智能合约"
@@ -2456,14 +2456,14 @@
       "wordCount": 3333
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/",
+      "id": "blog:https://smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "Solana 智能合约开发教程 (2)",
-      "url": "https://b.smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/",
+      "url": "https://smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/",
       "publishedAt": "2025-06-26T05:56:54.000Z",
-      "updatedAt": "2025-12-03T09:25:53.987Z",
+      "updatedAt": "2026-12-12T06:19:34.314Z",
       "tags": [
         "教程",
         "智能合约"
@@ -2478,7 +2478,7 @@
       "title": "Solana 智能合约开发教程 (1)",
       "url": "https://smallyu.net/2025/06/24/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B1/",
       "publishedAt": "2025-06-24T13:51:06.000Z",
-      "updatedAt": "2026-08-04T11:43:16.911Z",
+      "updatedAt": "2026-12-12T06:19:34.314Z",
       "tags": [
         "教程",
         "智能合约"

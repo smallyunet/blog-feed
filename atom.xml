@@ -4,7 +4,7 @@
   <subtitle>blog, blog-b, blog-crazy, old-blog, and microblog updates</subtitle>
   <link href="https://feed.smallyu.net/atom.xml" rel="self"/>
   <link href="https://feed.smallyu.net/"/>
-  <updated>2026-12-12T06:17:30.534Z</updated>
+  <updated>2026-12-12T06:21:09.013Z</updated>
   <id>https://feed.smallyu.net/</id>
   <author><name>smallyu</name></author>
   <entry>
@@ -2037,11 +2037,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>Solana 智能合约开发教程 (3)</title>
-    <link href="https://b.smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/"/>
-    <id>blog-b:https://b.smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/</id>
+    <link href="https://smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/"/>
+    <id>blog:https://smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/</id>
     <published>2025-06-27T16:01:01.000Z</published>
-    <updated>2025-12-03T09:25:53.988Z</updated>
-    <category term="B 面"/>
+    <updated>2026-12-12T06:19:34.314Z</updated>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这个一个零基础的系列教程，可以从最基本的操作开始学会 Solana 智能合约的开发。</p>
 <ul>
@@ -2050,11 +2050,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>Solana 智能合约开发教程 (2)</title>
-    <link href="https://b.smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/"/>
-    <id>blog-b:https://b.smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/</id>
+    <link href="https://smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/"/>
+    <id>blog:https://smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/</id>
     <published>2025-06-26T05:56:54.000Z</published>
-    <updated>2025-12-03T09:25:53.987Z</updated>
-    <category term="B 面"/>
+    <updated>2026-12-12T06:19:34.314Z</updated>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这个一个零基础的系列教程，可以从最基本的操作开始学会 Solana 智能合约的开发。</p>
 <ul>
@@ -2066,7 +2066,7 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
     <link href="https://smallyu.net/2025/06/24/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B1/"/>
     <id>blog:https://smallyu.net/2025/06/24/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B1/</id>
     <published>2025-06-24T13:51:06.000Z</published>
-    <updated>2026-08-04T11:43:16.911Z</updated>
+    <updated>2026-12-12T06:19:34.314Z</updated>
     <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个零基础的系列教程，可以从最基本的操作开始学会 Solana 智能合约的开发。</p>
