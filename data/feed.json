@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-12T02:07:55.341Z",
+  "generatedAt": "2026-12-12T05:40:58.754Z",
   "sources": [
     {
       "id": "blog",
@@ -5501,8 +5501,8 @@
       "publishedAt": "2022-04-21T13:31:39.000Z",
       "updatedAt": "2026-03-02T09:02:54.288Z",
       "tags": [
-        "梦想",
-        "观点"
+        "观点",
+        "梦想"
       ],
       "wordCount": 730
     },
