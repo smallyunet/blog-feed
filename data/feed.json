@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-12T06:27:40.694Z",
+  "generatedAt": "2026-12-12T06:28:47.844Z",
   "sources": [
     {
       "id": "blog",
@@ -1311,12 +1311,12 @@
       "wordCount": 270
     },
     {
-      "id": "blog:https://smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/",
+      "id": "blog-b:https://b.smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "硬件钱包与资产安全",
-      "url": "https://smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/",
+      "url": "https://b.smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/",
       "publishedAt": "2026-01-25T08:04:40.000Z",
       "updatedAt": "2026-01-25T08:05:22.061Z",
       "tags": [
@@ -1339,12 +1339,12 @@
       "wordCount": 959
     },
     {
-      "id": "blog:https://smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/",
+      "id": "blog-b:https://b.smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "预测市场比币圈更赌场",
-      "url": "https://smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/",
+      "url": "https://b.smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/",
       "publishedAt": "2026-01-15T00:43:43.000Z",
       "updatedAt": "2026-01-15T00:45:39.118Z",
       "tags": [
@@ -1491,12 +1491,12 @@
       "wordCount": 300
     },
     {
-      "id": "blog:https://smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/",
+      "id": "blog-b:https://b.smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "不要投资任何隐私币",
-      "url": "https://smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/",
+      "url": "https://b.smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/",
       "publishedAt": "2025-11-17T14:36:29.000Z",
       "updatedAt": "2025-11-17T14:37:26.258Z",
       "tags": [

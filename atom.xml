@@ -4,7 +4,7 @@
   <subtitle>blog, blog-b, blog-crazy, old-blog, and microblog updates</subtitle>
   <link href="https://feed.smallyu.net/atom.xml" rel="self"/>
   <link href="https://feed.smallyu.net/"/>
-  <updated>2026-12-12T06:27:40.694Z</updated>
+  <updated>2026-12-12T06:28:47.844Z</updated>
   <id>https://feed.smallyu.net/</id>
   <author><name>smallyu</name></author>
   <entry>
@@ -1125,11 +1125,11 @@
   </entry>
   <entry>
     <title>硬件钱包与资产安全</title>
-    <link href="https://smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/"/>
-    <id>blog:https://smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/</id>
+    <link href="https://b.smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/"/>
+    <id>blog-b:https://b.smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/</id>
     <published>2026-01-25T08:04:40.000Z</published>
     <updated>2026-01-25T08:05:22.061Z</updated>
-    <category term="博客"/>
+    <category term="B 面"/>
     <summary type="html"><![CDATA[<p>加密货币的资金管理，从最安全到最不安全的方式排名是：</p>
 <ol>
 <li>家族信托</li>
@@ -1156,11 +1156,11 @@
   </entry>
   <entry>
     <title>预测市场比币圈更赌场</title>
-    <link href="https://smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/"/>
-    <id>blog:https://smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/</id>
+    <link href="https://b.smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/"/>
+    <id>blog-b:https://b.smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/</id>
     <published>2026-01-15T00:43:43.000Z</published>
     <updated>2026-01-15T00:45:39.118Z</updated>
-    <category term="博客"/>
+    <category term="B 面"/>
     <summary type="html"><![CDATA[<ol>
 <li>预测市场不存在长期主义</li>
 <li>预测市场一定会有明确的结果</li>
@@ -1285,11 +1285,11 @@
   </entry>
   <entry>
     <title>不要投资任何隐私币</title>
-    <link href="https://smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/"/>
-    <id>blog:https://smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/</id>
+    <link href="https://b.smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/"/>
+    <id>blog-b:https://b.smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/</id>
     <published>2025-11-17T14:36:29.000Z</published>
     <updated>2025-11-17T14:37:26.258Z</updated>
-    <category term="博客"/>
+    <category term="B 面"/>
     <summary type="html"><![CDATA[<ol>
 <li>除了试图犯罪以外，真正需要协议级隐私的场景很少</li>
 <li>协议级隐私带来的是技术上的极度复杂、使用体验差</li>
