@@ -4,7 +4,7 @@
   <subtitle>blog, blog-b, blog-crazy, old-blog, and microblog updates</subtitle>
   <link href="https://feed.smallyu.net/atom.xml" rel="self"/>
   <link href="https://feed.smallyu.net/"/>
-  <updated>2026-12-12T06:23:46.395Z</updated>
+  <updated>2026-12-12T06:24:19.941Z</updated>
   <id>https://feed.smallyu.net/</id>
   <author><name>smallyu</name></author>
   <entry>
@@ -2505,11 +2505,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>对 2025 年区块链行业的预测</title>
-    <link href="https://smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/"/>
-    <id>blog:https://smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/</id>
+    <link href="https://b.smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/"/>
+    <id>blog-b:https://b.smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/</id>
     <published>2024-12-16T15:04:43.000Z</published>
-    <updated>2026-08-04T11:43:17.357Z</updated>
-    <category term="博客"/>
+    <updated>2026-12-12T06:22:13.469Z</updated>
+    <category term="B 面"/>
     <summary type="html"><![CDATA[<p>2024 年发生的事情：</p>
 <ol>
 <li><p>比特币减半、比特币通过现货 ETF、比特币新高</p>

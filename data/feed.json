@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-12T06:23:46.395Z",
+  "generatedAt": "2026-12-12T06:24:19.941Z",
   "sources": [
     {
       "id": "blog",
@@ -2971,14 +2971,14 @@
       "year": 2024
     },
     {
-      "id": "blog:https://smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/",
+      "id": "blog-b:https://b.smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "对 2025 年区块链行业的预测",
-      "url": "https://smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/",
+      "url": "https://b.smallyu.net/2024/12/16/%E5%AF%B92025%E5%B9%B4%E5%8C%BA%E5%9D%97%E9%93%BE%E8%A1%8C%E4%B8%9A%E7%9A%84%E9%A2%84%E6%B5%8B/",
       "publishedAt": "2024-12-16T15:04:43.000Z",
-      "updatedAt": "2026-08-04T11:43:17.357Z",
+      "updatedAt": "2026-12-12T06:22:13.469Z",
       "tags": [
         "区块链"
       ],
