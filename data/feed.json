@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-12T06:01:15.877Z",
+  "generatedAt": "2026-12-12T06:13:52.447Z",
   "sources": [
     {
       "id": "blog",
@@ -1832,12 +1832,12 @@
       "wordCount": 1489
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/",
+      "id": "blog:https://smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "DeFi 进阶: 闪电贷与套利",
-      "url": "https://b.smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/",
+      "url": "https://smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/",
       "publishedAt": "2025-08-21T11:50:22.000Z",
       "updatedAt": "2025-12-03T09:25:54.134Z",
       "tags": [
@@ -1846,12 +1846,12 @@
       "wordCount": 1221
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/",
+      "id": "blog:https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "DeFi 基础: 借贷与清算",
-      "url": "https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/",
+      "url": "https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/",
       "publishedAt": "2025-08-21T03:44:18.000Z",
       "updatedAt": "2025-12-03T09:25:54.134Z",
       "tags": [
@@ -1860,12 +1860,12 @@
       "wordCount": 1255
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/",
+      "id": "blog:https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "DeFi 基础: 预言机与报价",
-      "url": "https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/",
+      "url": "https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/",
       "publishedAt": "2025-08-21T03:24:02.000Z",
       "updatedAt": "2025-12-03T09:25:54.134Z",
       "tags": [
@@ -1881,7 +1881,7 @@
       "title": "DeFi 基础: 理解 AMM 定价机制",
       "url": "https://smallyu.net/2025/08/20/DeFi%E5%9F%BA%E7%A1%801/",
       "publishedAt": "2025-08-20T14:00:00.000Z",
-      "updatedAt": "2026-02-28T07:26:05.930Z",
+      "updatedAt": "2025-12-03T09:25:54.135Z",
       "tags": [
         "DeFi"
       ],
@@ -2206,12 +2206,12 @@
       "wordCount": 3016
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/",
+      "id": "blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "continuation教程: 实现抢占式协程调度",
-      "url": "https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/",
+      "url": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/",
       "publishedAt": "2025-07-23T04:17:12.000Z",
       "updatedAt": "2025-12-03T09:25:54.167Z",
       "tags": [
@@ -2221,12 +2221,12 @@
       "wordCount": 2025
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/",
+      "id": "blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "continuation 教程: 体验 Racket 语言",
-      "url": "https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/",
+      "url": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/",
       "publishedAt": "2025-07-23T04:16:12.000Z",
       "updatedAt": "2026-03-31T16:07:16.231Z",
       "tags": [
@@ -2236,12 +2236,12 @@
       "wordCount": 823
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/",
+      "id": "blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "continuation 教程: 用 shift/reset 实现协程调度",
-      "url": "https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/",
+      "url": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/",
       "publishedAt": "2025-07-23T04:15:12.000Z",
       "updatedAt": "2026-03-31T09:57:09.281Z",
       "tags": [
@@ -2251,12 +2251,12 @@
       "wordCount": 517
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/",
+      "id": "blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "continuation 教程: 用 call/cc 实现协程调度",
-      "url": "https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/",
+      "url": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/",
       "publishedAt": "2025-07-23T04:14:12.000Z",
       "updatedAt": "2026-03-31T09:50:58.435Z",
       "tags": [
@@ -2266,12 +2266,12 @@
       "wordCount": 1755
     },
     {
-      "id": "blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/",
+      "id": "blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/",
       "type": "article",
-      "source": "blog-b",
-      "sourceLabel": "B 面",
+      "source": "blog",
+      "sourceLabel": "博客",
       "title": "continuation 教程: 用 yield 实现协程调度",
-      "url": "https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/",
+      "url": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/",
       "publishedAt": "2025-07-23T04:13:12.000Z",
       "updatedAt": "2025-12-03T09:25:54.168Z",
       "tags": [
@@ -2288,7 +2288,7 @@
       "title": "continuation 教程: 理解 CPS",
       "url": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B1/",
       "publishedAt": "2025-07-23T04:12:12.000Z",
-      "updatedAt": "2026-05-27T07:28:42.310Z",
+      "updatedAt": "2026-03-31T07:07:45.572Z",
       "tags": [
         "continuation",
         "教程"

@@ -4,7 +4,7 @@
   <subtitle>blog, blog-b, blog-crazy, old-blog, and microblog updates</subtitle>
   <link href="https://feed.smallyu.net/atom.xml" rel="self"/>
   <link href="https://feed.smallyu.net/"/>
-  <updated>2026-12-12T06:01:15.877Z</updated>
+  <updated>2026-12-12T06:13:52.447Z</updated>
   <id>https://feed.smallyu.net/</id>
   <author><name>smallyu</name></author>
   <entry>
@@ -1559,11 +1559,11 @@
   </entry>
   <entry>
     <title>DeFi 进阶: 闪电贷与套利</title>
-    <link href="https://b.smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/"/>
-    <id>blog-b:https://b.smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/</id>
+    <link href="https://smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/"/>
+    <id>blog:https://smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/</id>
     <published>2025-08-21T11:50:22.000Z</published>
     <updated>2025-12-03T09:25:54.134Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 DeFi 系列教程，在动手实践的过程中，学习和理解 DeFi 相关的概念与原理：</p>
 <ol>
@@ -1572,11 +1572,11 @@
   </entry>
   <entry>
     <title>DeFi 基础: 借贷与清算</title>
-    <link href="https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/"/>
-    <id>blog-b:https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/</id>
+    <link href="https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/"/>
+    <id>blog:https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/</id>
     <published>2025-08-21T03:44:18.000Z</published>
     <updated>2025-12-03T09:25:54.134Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 DeFi 系列教程，在动手实践的过程中，学习和理解 DeFi 相关的概念与原理：</p>
 <ol>
@@ -1585,11 +1585,11 @@
   </entry>
   <entry>
     <title>DeFi 基础: 预言机与报价</title>
-    <link href="https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/"/>
-    <id>blog-b:https://b.smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/</id>
+    <link href="https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/"/>
+    <id>blog:https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/</id>
     <published>2025-08-21T03:24:02.000Z</published>
     <updated>2025-12-03T09:25:54.134Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 DeFi 系列教程，在动手实践的过程中，学习和理解 DeFi 相关的概念与原理：</p>
 <ol>
@@ -1601,7 +1601,7 @@
     <link href="https://smallyu.net/2025/08/20/DeFi%E5%9F%BA%E7%A1%801/"/>
     <id>blog:https://smallyu.net/2025/08/20/DeFi%E5%9F%BA%E7%A1%801/</id>
     <published>2025-08-20T14:00:00.000Z</published>
-    <updated>2026-02-28T07:26:05.930Z</updated>
+    <updated>2025-12-03T09:25:54.135Z</updated>
     <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 DeFi 系列教程，在动手实践的过程中，学习和理解 DeFi 相关的概念与原理：</p>
@@ -1852,11 +1852,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>continuation教程: 实现抢占式协程调度</title>
-    <link href="https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/"/>
-    <id>blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/</id>
+    <link href="https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/"/>
+    <id>blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/</id>
     <published>2025-07-23T04:17:12.000Z</published>
     <updated>2025-12-03T09:25:54.167Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 continuation 系列教程：</p>
 <ol>
@@ -1865,11 +1865,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>continuation 教程: 体验 Racket 语言</title>
-    <link href="https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/"/>
-    <id>blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/</id>
+    <link href="https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/"/>
+    <id>blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/</id>
     <published>2025-07-23T04:16:12.000Z</published>
     <updated>2026-03-31T16:07:16.231Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 continuation 系列教程：</p>
 <ol>
@@ -1878,11 +1878,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>continuation 教程: 用 shift/reset 实现协程调度</title>
-    <link href="https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/"/>
-    <id>blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/</id>
+    <link href="https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/"/>
+    <id>blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/</id>
     <published>2025-07-23T04:15:12.000Z</published>
     <updated>2026-03-31T09:57:09.281Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 continuation 系列教程：</p>
 <ol>
@@ -1891,11 +1891,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>continuation 教程: 用 call/cc 实现协程调度</title>
-    <link href="https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/"/>
-    <id>blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/</id>
+    <link href="https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/"/>
+    <id>blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/</id>
     <published>2025-07-23T04:14:12.000Z</published>
     <updated>2026-03-31T09:50:58.435Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 continuation 系列教程：</p>
 <ol>
@@ -1904,11 +1904,11 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
   </entry>
   <entry>
     <title>continuation 教程: 用 yield 实现协程调度</title>
-    <link href="https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/"/>
-    <id>blog-b:https://b.smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/</id>
+    <link href="https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/"/>
+    <id>blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/</id>
     <published>2025-07-23T04:13:12.000Z</published>
     <updated>2025-12-03T09:25:54.168Z</updated>
-    <category term="B 面"/>
+    <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 continuation 系列教程：</p>
 <ol>
@@ -1920,7 +1920,7 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
     <link href="https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B1/"/>
     <id>blog:https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B1/</id>
     <published>2025-07-23T04:12:12.000Z</published>
-    <updated>2026-05-27T07:28:42.310Z</updated>
+    <updated>2026-03-31T07:07:45.572Z</updated>
     <category term="博客"/>
     <summary type="html"><![CDATA[<blockquote>
 <p>这是一个 continuation 系列教程：</p>
