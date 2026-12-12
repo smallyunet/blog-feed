@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
-  "generatedAt": "2026-12-12T05:52:31.422Z",
+  "generatedAt": "2026-12-12T05:53:42.277Z",
   "sources": [
     {
       "id": "blog",
@@ -465,14 +465,14 @@
       "wordCount": 196
     },
     {
-      "id": "blog:https://smallyu.net/2026/08/09/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E7%94%9F%E6%80%81%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E5%81%9A/",
+      "id": "blog-b:https://b.smallyu.net/2026/08/09/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E7%94%9F%E6%80%81%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E5%81%9A/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "预测市场生态的项目为什么难做",
-      "url": "https://smallyu.net/2026/08/09/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E7%94%9F%E6%80%81%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E5%81%9A/",
+      "url": "https://b.smallyu.net/2026/08/09/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E7%94%9F%E6%80%81%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9A%BE%E5%81%9A/",
       "publishedAt": "2026-08-09T15:14:31.000Z",
-      "updatedAt": "2026-11-28T22:52:52.278Z",
+      "updatedAt": "2026-12-12T05:50:41.065Z",
       "tags": [
         "工作"
       ],
@@ -682,14 +682,14 @@
       "wordCount": 903
     },
     {
-      "id": "blog:https://smallyu.net/2026/07/10/%E5%81%9APolymarket%E9%A1%B9%E7%9B%AE%E8%B8%A9%E7%9A%84%E5%9D%91/",
+      "id": "blog-b:https://b.smallyu.net/2026/07/10/%E5%81%9APolymarket%E9%A1%B9%E7%9B%AE%E8%B8%A9%E7%9A%84%E5%9D%91/",
       "type": "article",
-      "source": "blog",
-      "sourceLabel": "博客",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
       "title": "做 Polymarket 项目踩的坑",
-      "url": "https://smallyu.net/2026/07/10/%E5%81%9APolymarket%E9%A1%B9%E7%9B%AE%E8%B8%A9%E7%9A%84%E5%9D%91/",
+      "url": "https://b.smallyu.net/2026/07/10/%E5%81%9APolymarket%E9%A1%B9%E7%9B%AE%E8%B8%A9%E7%9A%84%E5%9D%91/",
       "publishedAt": "2026-07-10T11:53:28.000Z",
-      "updatedAt": "2026-07-10T11:53:28.685Z",
+      "updatedAt": "2026-12-12T05:50:41.064Z",
       "tags": [
         "Polymarket"
       ],
@@ -1912,8 +1912,8 @@
       "publishedAt": "2025-08-18T13:50:50.000Z",
       "updatedAt": "2025-08-22T08:54:30.257Z",
       "tags": [
-        "编程语言",
-        "Go"
+        "Go",
+        "编程语言"
       ],
       "wordCount": 3285
     },
@@ -2290,8 +2290,8 @@
       "publishedAt": "2025-07-23T04:12:12.000Z",
       "updatedAt": "2026-05-27T07:28:42.310Z",
       "tags": [
-        "教程",
-        "continuation"
+        "continuation",
+        "教程"
       ],
       "wordCount": 2009
     },
@@ -2480,8 +2480,8 @@
       "publishedAt": "2025-06-24T13:51:06.000Z",
       "updatedAt": "2026-08-04T11:43:16.911Z",
       "tags": [
-        "智能合约",
-        "教程"
+        "教程",
+        "智能合约"
       ],
       "wordCount": 2005
     },
