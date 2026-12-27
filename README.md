@@ -6,7 +6,6 @@ Sources:
 
 - `blog`: `https://smallyu.net/atom.xml`
 - `blog-b`: `https://b.smallyu.net/atom.xml`
-- `blog-crazy`: `https://crazy.smallyu.net/atom.xml`
 - `old-blog`: `https://old-blog.smallyu.net/auto.xml`
 - `blog-micro`: `https://t.smallyu.net/data/*.json`
 

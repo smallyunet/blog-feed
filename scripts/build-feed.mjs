@@ -24,13 +24,6 @@ const articleSources = [
     localAtom: new URL("../../blog-b/docs/atom.xml", import.meta.url),
   },
   {
-    id: "blog-crazy",
-    label: "疯狂版",
-    url: "https://crazy.smallyu.net/",
-    atomUrl: "https://crazy.smallyu.net/atom.xml",
-    localAtom: new URL("../../blog-crazy/docs/atom.xml", import.meta.url),
-  },
-  {
     id: "old-blog",
     label: "旧博客",
     url: "https://old-blog.smallyu.net/",
@@ -160,7 +153,7 @@ function normalizeArticleEntry(source, entry) {
     contentHtml,
     text: stripHtml(contentHtml),
     tags,
-    ...(["blog", "blog-b", "blog-crazy"].includes(source.id) && tags.includes("AI 文章库")
+    ...(["blog", "blog-b"].includes(source.id) && tags.includes("AI 文章库")
       ? { collection: "ai" }
       : {}),
   };
@@ -303,7 +296,7 @@ function buildAtom(items, generatedAt) {
   return `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>smallyu feed</title>
-  <subtitle>blog, blog-b, blog-crazy, old-blog, and microblog updates</subtitle>
+  <subtitle>blog, blog-b, old-blog, and microblog updates</subtitle>
   <link href="https://feed.smallyu.net/atom.xml" rel="self"/>
   <link href="https://feed.smallyu.net/"/>
   <updated>${generatedAt}</updated>
@@ -354,7 +347,7 @@ async function main() {
   const items = sortItems([...articleItems, ...microItems]);
   const payload = {
     title: "smallyu feed",
-    description: "Aggregated updates from 博客, B 面, 疯狂版, 旧博客, and 微博.",
+    description: "Aggregated updates from 博客, B 面, 旧博客, and 微博.",
     generatedAt,
     sources: [...articleSources, microSource].map(({ id, label, url }) => ({ id, label, url })),
     count: items.length,
