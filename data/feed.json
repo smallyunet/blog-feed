@@ -1,7 +1,7 @@
 {
   "title": "smallyu feed",
   "description": "Aggregated updates from 博客, B 面, 旧博客, and 微博.",
-  "generatedAt": "2026-12-28T02:06:36.969Z",
+  "generatedAt": "2026-12-28T12:01:31.107Z",
   "sources": [
     {
       "id": "blog",
@@ -24,8 +24,22 @@
       "url": "https://t.smallyu.net/"
     }
   ],
-  "count": 691,
+  "count": 692,
   "items": [
+    {
+      "id": "blog-b:https://b.smallyu.net/2026/12/28/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%AE%B6%E4%B8%8D%E5%96%9C%E6%AC%A2%E5%AE%9A%E6%8A%95/",
+      "type": "article",
+      "source": "blog-b",
+      "sourceLabel": "B 面",
+      "title": "为什么大家不喜欢定投",
+      "url": "https://b.smallyu.net/2026/12/28/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%AE%B6%E4%B8%8D%E5%96%9C%E6%AC%A2%E5%AE%9A%E6%8A%95/",
+      "publishedAt": "2026-12-28T11:59:38.000Z",
+      "updatedAt": "2026-12-28T11:59:38.905Z",
+      "tags": [
+        "投资"
+      ],
+      "wordCount": 469
+    },
     {
       "id": "blog-b:https://b.smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/",
       "type": "article",
